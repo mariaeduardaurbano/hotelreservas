@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Reservas</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <aside class="sidebar">
+        <h2>Hotel Reservas</h2>
+
+        <a href="index.html"> Quartos </a>
+
+        <a class="ativo"> Reservas </a>
+
+        <a href=" "> Sobre </a>
+      </aside>
+
+      <main>
+        <div class="topo">
+          <h1>Reservas</h1>
+
+          <button onclick="abrirModalReserva()">+ Nova Reserva</button>
+        </div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Hóspede</th>
+              <th>Entrada</th>
+              <th>Saída</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+
+          <tbody id="lista-reservas"></tbody>
+        </table>
+
+        <button onclick="voltar()">Voltar</button>
+      </main>
+    </div>
+
+    <div id="modalReserva" class="modal">
+      <div class="modal-content">
+        <h2>Nova Reserva</h2>
+
+        <input id="hospede" placeholder="Nome do hóspede" />
+
+        <input id="entrada" type="date" />
+
+        <input id="saida" type="date" />
+
+        <button onclick="salvarReserva()">Salvar</button>
+
+        <button onclick="fecharModalReserva()">Cancelar</button>
+      </div>
+    </div>
+
+    <script src="script2.js"></script>
+  </body>
+</html>

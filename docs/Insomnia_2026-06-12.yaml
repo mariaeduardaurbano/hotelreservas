@@ -1,0 +1,570 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1755867556471
+  modified: 1755867556471
+  description: ""
+collection:
+  - name: Biblioteca
+    meta:
+      id: fld_d8ea9ad13e264510b18bb95142eabf59
+      created: 1756466508237
+      modified: 1757077409803
+      sortKey: -1756466508237
+      description: ""
+    children:
+      - name: Usuarios
+        meta:
+          id: fld_6769cfac4fe54fd987f365bd2e8fd62d
+          created: 1756466564240
+          modified: 1757077413964
+          sortKey: -1756466564240
+          description: ""
+  - name: Livros
+    meta:
+      id: fld_beb88232fa124717be6db04978dfd9a6
+      created: 1756476887362
+      modified: 1756476887362
+      sortKey: -1756476887362
+      description: ""
+  - name: Musicas
+    meta:
+      id: fld_34625086cd35409b9812f6a97b46feca
+      created: 1757078276176
+      modified: 1757078276176
+      sortKey: -1757078276176
+      description: ""
+  - name: Usuarios
+    meta:
+      id: fld_0d4df9bf14944c4c8a3d659cc3dac3bd
+      created: 1757079218438
+      modified: 1757079218438
+      sortKey: -1757079218438
+      description: ""
+  - name: Playlists
+    meta:
+      id: fld_ca4ac04030ac4e77a44a7b05cc33f0fa
+      created: 1757079633782
+      modified: 1757079633782
+      sortKey: -1757079633782
+      description: ""
+  - name: Playlist_musicas
+    meta:
+      id: fld_919f9aa7ed824a2e93cc5def12a32134
+      created: 1757081524564
+      modified: 1757081524564
+      sortKey: -1757081524564
+      description: ""
+  - name: Quartos
+    meta:
+      id: fld_2133eed0c8e14f9ab9f739dfc2643dba
+      created: 1757703421147
+      modified: 1757703421147
+      sortKey: -1757703421147
+      description: ""
+  - name: provaPWBE
+    meta:
+      id: fld_f26b97efb0cf4cfca933f4c4d929979a
+      created: 1758288289255
+      modified: 1758288289255
+      sortKey: -1758288289255
+      description: ""
+    children:
+      - name: Clientes
+        meta:
+          id: fld_189cac7e647b453d84c1421c2e649ef0
+          created: 1758288423675
+          modified: 1758288430492
+          sortKey: -1758288430456
+          description: ""
+      - name: Produtos
+        meta:
+          id: fld_590742b77a494f238d0e52c5b3f6e33d
+          created: 1758289139913
+          modified: 1758289142801
+          sortKey: -1758288430556
+          description: ""
+      - name: Compras
+        meta:
+          id: fld_2a81d605598c4e99a071492a846b9a12
+          created: 1758289838511
+          modified: 1758289840782
+          sortKey: -1758288430656
+          description: ""
+  - name: Locadora
+    meta:
+      id: fld_7d1d4eacdc364c3f906a5150da11d1bd
+      created: 1759231112723
+      modified: 1759231112723
+      sortKey: -1759231112723
+      description: ""
+  - name: Cinema
+    meta:
+      id: fld_535d13eac1d247fcb9616ae9930240fb
+      created: 1759512677445
+      modified: 1759512677445
+      sortKey: -1759512677445
+      description: ""
+  - name: base_teste
+    meta:
+      id: fld_2d01121f12824b458fbf360dc9e14f4a
+      created: 1760703410499
+      modified: 1760703410499
+      sortKey: -1760703410499
+      description: ""
+  - name: Sala_de_estudos
+    meta:
+      id: fld_d812c1ee461f4c94bb749483b18d4642
+      created: 1764334927033
+      modified: 1764334927033
+      sortKey: -1764334927034
+      description: ""
+    children:
+      - name: Alunos
+        meta:
+          id: fld_9beac01fb0cb4895b7fe2fdb1ac99d65
+          created: 1764334955417
+          modified: 1764338836414
+          sortKey: -1764334957158
+          description: ""
+      - name: Salas
+        meta:
+          id: fld_bed6632394504c3fa3079056737ab72f
+          created: 1764338810338
+          modified: 1764338825831
+          sortKey: -1764334957258
+          description: ""
+      - name: Reservas
+        meta:
+          id: fld_01500c91d5f34bcd81485e5c7ac122c7
+          created: 1764346582290
+          modified: 1764346584999
+          sortKey: -1764334957358
+          description: ""
+  - name: Clinica Vida+
+    meta:
+      id: fld_2f05d25dc7bc43f7bc6b470bd367aa4a
+      created: 1764681583598
+      modified: 1764681583598
+      sortKey: -1764681583598
+      description: ""
+  - name: Sistema de Adoção
+    meta:
+      id: fld_246fd6108bc14a28a86a61796d5b63e0
+      created: 1764700685670
+      modified: 1764700685670
+      sortKey: -1764700685670
+      description: ""
+    children:
+      - name: Adotante
+        meta:
+          id: fld_3f228911911941d3a6cc10a2bf601143
+          created: 1764700697302
+          modified: 1764700699333
+          sortKey: -1764700699281
+          description: ""
+      - name: Animal
+        meta:
+          id: fld_86c21b8f853744b694a696b3736e5122
+          created: 1764705833771
+          modified: 1764705836322
+          sortKey: -1764700699381
+          description: ""
+      - name: Adocao
+        meta:
+          id: fld_183c80961caa4af2910ae70e776eba1f
+          created: 1764784268840
+          modified: 1764784271274
+          sortKey: -1764700699481
+          description: ""
+  - name: Aula02
+    meta:
+      id: fld_dec9c2f58d71463d8ec48ca892a20a1f
+      created: 1770817193244
+      modified: 1770817193244
+      sortKey: -1770817193244
+      description: ""
+  - name: Escola
+    meta:
+      id: fld_116fdee15dc1402393df5f6dae6e0f18
+      created: 1771010351586
+      modified: 1771010404957
+      sortKey: -1771010351586
+      description: ""
+  - name: Aula 03 - atividade
+    meta:
+      id: fld_dbd679e8a23f401da19a8b9673f0b0cd
+      created: 1772210290395
+      modified: 1772210290395
+      sortKey: -1772210290395
+      description: ""
+    children:
+      - name: Carros
+        meta:
+          id: fld_e457fdaf9f5a4e818fd2379f9bef4235
+          created: 1772210290401
+          modified: 1772210290401
+          sortKey: -1772210290401
+          description: ""
+      - name: Clientes
+        meta:
+          id: fld_a98ce7230b5d4d5a8d0bf9d28dc85583
+          created: 1772210290508
+          modified: 1772210290508
+          sortKey: -1772210290508
+          description: ""
+  - name: gitparty
+    meta:
+      id: fld_d326ea1775f84723adc2a9493e6bd9af
+      created: 1773423377771
+      modified: 1773423377771
+      sortKey: -1773423377771
+      description: ""
+    children:
+      - name: Usuarios
+        meta:
+          id: fld_414d5084379a450895db264b100e0d78
+          created: 1773423377774
+          modified: 1773423377774
+          sortKey: -1773423377774
+          description: ""
+      - name: Eventos
+        meta:
+          id: fld_f29c3fb328094cd9b3fa21d51d2c521d
+          created: 1773423377792
+          modified: 1773423377792
+          sortKey: -1773423377792
+          description: ""
+      - name: Inscricoes
+        meta:
+          id: fld_1a98417254894da3a4cb63882349efb6
+          created: 1773423377826
+          modified: 1773423377826
+          sortKey: -1773423377826
+          description: ""
+  - name: upload-file
+    meta:
+      id: fld_8b18cc136c52494e95a384b451937d36
+      created: 1775843931954
+      modified: 1775843931954
+      sortKey: -1775843931954
+      description: ""
+    children:
+      - name: Publicacao
+        meta:
+          id: fld_3a1af292a8fc4e7f934fb26e7bfb0c73
+          created: 1775843931959
+          modified: 1775843931959
+          sortKey: -1775843931959
+          description: ""
+      - name: Imagem
+        meta:
+          id: fld_76b4bf9027a248b886f5fc621cec01c6
+          created: 1775843931974
+          modified: 1775843931974
+          sortKey: -1775843931974
+          description: ""
+  - name: DailyChek
+    meta:
+      id: fld_0e04936f0f9440feb3d207a531903557
+      created: 1778077023891
+      modified: 1778077023891
+      sortKey: -1778077023891
+      description: ""
+  - name: api
+    meta:
+      id: fld_1340ba1a57904065ae9f54ef2dcecbfc
+      created: 1779303153514
+      modified: 1779303153514
+      sortKey: -1779303153514
+      description: ""
+    children:
+      - name: Automovel
+        meta:
+          id: fld_4bd3ee9a91884d0f93170c8743b950fc
+          created: 1779303153517
+          modified: 1779303153517
+          sortKey: -1779303153517
+          description: ""
+      - name: Estadia
+        meta:
+          id: fld_73f98b1f26874eac964e9734db3dd22f
+          created: 1779303153530
+          modified: 1779303153530
+          sortKey: -1779303153530
+          description: ""
+  - name: Hotel Reservas
+    meta:
+      id: fld_0b70c3f94fba445b874b3e0b009c4f94
+      created: 1781263832972
+      modified: 1781263832972
+      sortKey: -1781263832972
+      description: ""
+    children:
+      - name: Quartos
+        meta:
+          id: fld_2a3817381a714a89b0dc2c565bc237ad
+          created: 1781263845683
+          modified: 1781263845683
+          sortKey: -1781263845683
+          description: ""
+        children:
+          - url: http://localhost:3000/quartos/cadastrar
+            name: Cadastrar
+            meta:
+              id: req_d2a5a879afce485d874ac18c905e835c
+              created: 1781263863925
+              modified: 1781265015710
+              isPrivate: false
+              description: ""
+              sortKey: -1781263863925
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "numero": "150",
+                  "tipo": "Suíte simples"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/quartos/listar
+            name: Listar
+            meta:
+              id: req_90da8b98f40948a09af1da68574b04ca
+              created: 1781264912958
+              modified: 1781264930694
+              isPrivate: false
+              description: ""
+              sortKey: -1781264912958
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.6.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/quartos/buscar/2
+            name: Buscar
+            meta:
+              id: req_2ca2e85b35c242b195fa56149906758f
+              created: 1781264945412
+              modified: 1781264962956
+              isPrivate: false
+              description: ""
+              sortKey: -1781264945412
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.6.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/quartos/excluir/4
+            name: Deletar
+            meta:
+              id: req_ad7d5df6178c414288bb47db8121e67f
+              created: 1781265039195
+              modified: 1781265072194
+              isPrivate: false
+              description: ""
+              sortKey: -1781265039195
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/12.6.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/quartos/atualizar/1
+            name: Atualizar
+            meta:
+              id: req_442ada5e129b46cba735162d944952fd
+              created: 1781265074961
+              modified: 1781265131989
+              isPrivate: false
+              description: ""
+              sortKey: -1781265074961
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                	{
+                		"numero": "204",
+                		"tipo": "Casal"
+                	}
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.6.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Reservas
+        meta:
+          id: fld_fec68b6cd1c34bb99a37e0250637a1c7
+          created: 1781265170275
+          modified: 1781265172776
+          sortKey: -1781263845783
+          description: ""
+        children:
+          - url: http://localhost:3000/reservas/cadastrar
+            name: Cadastrar
+            meta:
+              id: req_0366f032018b4062861d14f7d2c16d89
+              created: 1781265200596
+              modified: 1781265357509
+              isPrivate: false
+              description: ""
+              sortKey: -1781265202610
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "hospede": "Maria Eduarda",
+                  "data_entrada": "2026-06-28",
+                  "data_saida": "2026-06-31",
+                  "quarto_id": 1
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.6.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/reservas/listar
+            name: Listar
+            meta:
+              id: req_220348cdbbd4444da3466743979e637b
+              created: 1781265448859
+              modified: 1781265456275
+              isPrivate: false
+              description: ""
+              sortKey: -1781265202510
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.6.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/reservas/quarto/1
+            name: Reservas Quarto
+            meta:
+              id: req_7f44db41306b488ea6481ac1e2514ac3
+              created: 1781265483377
+              modified: 1781265494144
+              isPrivate: false
+              description: ""
+              sortKey: -1781265202410
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.6.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/reservas/excluir/1
+            name: Deletar
+            meta:
+              id: req_2484d6a7f9df450a9b8b824a163a2ff1
+              created: 1781265517419
+              modified: 1781265528954
+              isPrivate: false
+              description: ""
+              sortKey: -1781265202310
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/12.6.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466116391
+    modified: 1756466116391
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466116219
+    modified: 1756466116219
+    isPrivate: false
